@@ -46,7 +46,7 @@
     "typescript": "^6.0.0"
   },
   "devDependencies": {
-    "@sumup-oss/foundry": "^10.1.0",
+    "@sumup-oss/foundry": "^10.2.0",
     "drizzle-kit": "^0.31.11",
     "prettier-plugin-astro": "^1.1.2",
     "wrangler": "^4.154.0"
